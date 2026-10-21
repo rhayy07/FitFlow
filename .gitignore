@@ -1,0 +1,26 @@
+﻿# Gradle
+.gradle/
+**/build/
+
+# Android Studio e IntelliJ
+.idea/
+*.iml
+
+# Configuração local do Android SDK
+local.properties
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Chaves e arquivos de assinatura Android
+*.jks
+*.keystore
+
+# Logs
+*.log
